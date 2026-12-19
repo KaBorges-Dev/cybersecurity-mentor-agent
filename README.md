@@ -50,7 +50,7 @@ O primeiro teste teve como objetivo verificar se o agente conseguia identificar 
 
 Figura 1 — Código original da aplicação utilizado nos testes.
 
-
+![Figura 1 - Código original](images/figura1.png)
 
 Figura 2 — Solicitação de análise de vulnerabilidades ao agente original.
 
