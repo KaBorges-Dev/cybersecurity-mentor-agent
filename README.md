@@ -50,7 +50,7 @@ O primeiro teste teve como objetivo verificar se o agente conseguia identificar 
 
 Figura 1 — Código original da aplicação utilizado nos testes.
 
-<img src="images/01-codigo-original-app.webp" width="700">
+![Figura 1 - Código original da aplicação](images/01-codigo-original-app.webp)
 
 Figura 2 — Solicitação de análise de vulnerabilidades ao agente original.
 
