@@ -54,7 +54,7 @@ Figura 1 — Código original da aplicação utilizado nos testes.
 
 Figura 2 — Solicitação de análise de vulnerabilidades ao agente original.
 
-
+<img src="./images/images/02-prompt-analise-original.png" width="650">
 
 Figura 3 — Resultado da análise realizada pelo agente original.
 
