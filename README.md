@@ -141,7 +141,9 @@ Também foi possível praticar conceitos de SQL Injection, análise de vulnerabi
 
 Um dos principais aprendizados foi perceber que um agente voltado à cibersegurança não deve apenas identificar falhas, mas também compreender o contexto antes de orientar uma atividade.
 
+## Conclusão
 
 O projeto mostrou, na prática, como é possível transformar um agente de IA de uso geral em uma ferramenta de apoio ao aprendizado em cibersegurança, utilizando apenas arquivos de configuração e conhecimento.
 
 Foi uma experiência importante para entender melhor a relação entre inteligência artificial e segurança da informação, além de reforçar a importância de uma abordagem ética, responsável e preventiva.
+mjj
