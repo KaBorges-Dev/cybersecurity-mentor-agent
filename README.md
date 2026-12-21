@@ -13,7 +13,7 @@ O projeto foi desenvolvido a partir do repositório-base da DIO, utilizando o am
 
 ---
 
-## Objetivos
+
 
 - Especializar o agente em análise de vulnerabilidades.
 - Desenvolver uma abordagem defensiva, ética e didática.
